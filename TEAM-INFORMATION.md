@@ -1,1 +1,1 @@
-[TEAM INFORMATION](https://github.com/N-Division-2025-26-Odd/Repo-11/wiki/TEAM-INFORMATION)
+# 1.TEAM INFORMATION
