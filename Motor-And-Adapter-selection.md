@@ -37,15 +37,6 @@ used for comparative sustainability assessment.
   </tr>
 
   <tr>
-    <td>MG996R Servo Motor</td>
-    <td>1</td>
-    <td>0.040 × 0.020 × 0.040</td>
-    <td>3.2 × 10<sup>-5</sup></td>
-    <td>2.2 × 10<sup>5</sup></td>
-    <td><b>7.04</b></td>
-  </tr>
-
-  <tr>
     <td>L298N Motor Driver</td>
     <td>1</td>
     <td>0.043 × 0.043 × 0.027</td>
@@ -74,14 +65,14 @@ used for comparative sustainability assessment.
 
   <tr>
     <td colspan="5" align="right"><b>Total Embodied Energy</b></td>
-    <td><b>38.79 MJ</b></td>
+    <td><b>31.75 MJ</b></td>
   </tr>
 </table>
 
 <h3>Justification for Selection</h3>
 <ul>
   <li>N20 DC motors were selected for compact size and low embodied energy.</li>
-  <li>SG90 and MG996R servo motors provide precise motion required for transformation.</li>
+  <li>SG90 servo motor provides precise motion required for transformation.</li>
   <li>L298N motor driver ensures reliable motor control with moderate embodied energy.</li>
   <li>Buck converters improve power efficiency, reducing operational energy losses.</li>
   <li>The selected components balance performance, availability, cost, and sustainability.</li>
@@ -92,6 +83,7 @@ used for comparative sustainability assessment.
 literature-based volumetric embodied energy values due to the absence of
 manufacturer-specific embodied energy data.
 </p>
+
 
 <h2 align="center">Torque and Power Requirement Analysis</h2>
 
