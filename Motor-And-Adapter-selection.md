@@ -29,11 +29,11 @@ used for comparative sustainability assessment.
 
   <tr>
     <td>SG90 Micro Servo Motor</td>
-    <td>1</td>
+    <td>5</td>
     <td>0.023 × 0.012 × 0.029</td>
-    <td>8.0 × 10<sup>-6</sup></td>
+    <td>4.0 × 10<sup>-5</sup></td>
     <td>2.2 × 10<sup>5</sup></td>
-    <td><b>1.76</b></td>
+    <td><b>8.80</b></td>
   </tr>
 
   <tr>
@@ -65,14 +65,14 @@ used for comparative sustainability assessment.
 
   <tr>
     <td colspan="5" align="right"><b>Total Embodied Energy</b></td>
-    <td><b>31.75 MJ</b></td>
+    <td><b>38.79 MJ</b></td>
   </tr>
 </table>
 
 <h3>Justification for Selection</h3>
 <ul>
   <li>N20 DC motors were selected for compact size and low embodied energy.</li>
-  <li>SG90 servo motor provides precise motion required for transformation.</li>
+  <li>SG90 servo motors provide precise motion required for transformation.</li>
   <li>L298N motor driver ensures reliable motor control with moderate embodied energy.</li>
   <li>Buck converters improve power efficiency, reducing operational energy losses.</li>
   <li>The selected components balance performance, availability, cost, and sustainability.</li>
@@ -145,7 +145,7 @@ under worst-case operating conditions.
     <td>SG90 Servo Motor</td>
     <td>5</td>
     <td>0.8</td>
-    <td>4</td>
+    <td>4.0</td>
   </tr>
 
   <tr>
@@ -197,9 +197,10 @@ to ensure reliable operation.
 
 <p>
 Torque analysis confirms that the selected N20 DC motors are capable of driving the robot
-under full load conditions. Stall current estimation indicates a maximum current requirement
-of approximately 10 A. Hence, a 20 A buck converter is used for motor supply, while a separate
-buck converter is employed for 5 V servo and control electronics. Power calculations show a
-maximum requirement of approximately 60 W, and therefore a 65 W adapter is selected to ensure
-safe and reliable operation with sufficient headroom.
+under full load conditions. Stall current estimation considering five servo motors indicates
+a maximum current requirement of approximately 10 A. Therefore, a 20 A buck converter is used
+for motor supply, while a separate buck converter is employed for 5 V servo and control
+electronics. Power calculations show a maximum requirement of approximately 60 W, and
+therefore a 65 W adapter is selected to ensure safe and reliable operation with sufficient
+headroom.
 </p>
