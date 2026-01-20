@@ -137,22 +137,15 @@ under worst-case operating conditions.
   <tr>
     <td>N20 DC Motor</td>
     <td>2</td>
-    <td>3.0</td>
-    <td>6.0</td>
-  </tr>
-
-  <tr>
-    <td>MG996R Servo Motor</td>
-    <td>1</td>
-    <td>2.5</td>
-    <td>2.5</td>
+    <td>2.0</td>
+    <td>4.0</td>
   </tr>
 
   <tr>
     <td>SG90 Servo Motor</td>
-    <td>1</td>
-    <td>1.0</td>
-    <td>1.0</td>
+    <td>5</td>
+    <td>0.8</td>
+    <td>4</td>
   </tr>
 
   <tr>
@@ -163,10 +156,10 @@ under worst-case operating conditions.
   </tr>
 
   <tr>
-    <td>ESP32 + MPU6050</td>
+    <td>ESP32</td>
     <td>1</td>
-    <td>0.5</td>
-    <td>0.5</td>
+    <td>0.8</td>
+    <td>0.8</td>
   </tr>
 
   <tr>
